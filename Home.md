@@ -114,12 +114,6 @@ options
                         Example : -mf comment.txt -> say all the contents of comment.txt.
 -sf TEXTFILE          : Output the contents of TEXTFILE in tts.
                         Example : -sf comment.txt -> say the contents of comment.txt by line.
-
--samplingrate Hz      : Change audio sampling rate. Default is 44100 (44.1kHz).
-                        Example : -samplingrate 8000 -> Change the sampling rate to 8kHz.
-                        Note: Quantization bit number is 16bit only.
--outputdevice DEV     : Change playback device.
-                        Example: -outputdevice "OUT(UA-4FX)" -> Output audio to device "OUT(UA-4FX)"
 ```
 Options1
 ````
