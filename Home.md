@@ -335,7 +335,7 @@ f:\sandbox>voxsay -prod voicevox -renderingmode sing -index 3008 -mf SampleMML.t
 
 f:\sandbox>
 ```
-"えだまめを:ADAA8" の"ま"に対応する3回目のAを2つに分割して"えだまめを:ADA8A8A8"に変換されます。そのため"を"も歌唱対象になります。
+"えだまめを:ADAA8" の"ま"に対応する2回目のAを2つに分割して"えだまめを:ADA8A8A8"に変換されます。そのため"を"も歌唱対象になります。
 
 | 歌詞    | 音符  |
 |--------|--------|
