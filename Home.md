@@ -1,4 +1,4 @@
-# Welcome to the voxsay wiki!
+# voxsayコマンドの説明
 
 update: 2024-03-03
 
