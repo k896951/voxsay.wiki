@@ -342,6 +342,12 @@ f:\sandbox>
 
 ## -save,-mf,-sfオプションの組み合わせ
 
+```
+-save sample.wav -t text       : Output sample.wav
+-save sample.wav -mf textfile  : Output sample.wav
+-save sample.wav -sf textfile  : Output sample_000001.wav, sample_000002.wav, …　Outputs a wav file for the number of lines in the textfile.
+```
+
 テキストファイルを使う場合、
 <br/>-mf オプションを使うとファイル内容すべてを一度に処理します。-save オプションを指定した場合1つのwavファイルを保存します。
 <br/>-sf オプションを使うとファイル内容を1行ずつ処理します。-save オプションを指定した場合ファイルの行数に従ってwavファイルが保存されます。
@@ -352,11 +358,6 @@ voxsay -prod voicevox -renderingmode sing -save sample.wav -sf SampleMML.txt
 ```
 を実行すると、1行目がスキップされるので sample_000002.wav, sample_000003.wav が保存されます。
 
-```
--save sample.wav -t text       : Output sample.wav
--save sample.wav -mf textfile  : Output sample.wav
--save sample.wav -sf textfile  : Output sample_000001.wav, sample_000002.wav, …　Outputs a wav file for the number of lines in the textfile.
-```
 ## 標準入力
 -mf,-sfオプションのファイル名に "-" を指定すると、標準入力からテキストを入力します。
 ```
