@@ -192,9 +192,9 @@ f:\sandbox>
 指定例
 ```
 voxsay -devlist
-voxsay <-renderingmode sing> [Options1] -list
-voxsay <-renderingmode sing> [Options1] [-save FILENAME] <-index N> [Options2] -t  TALKTEXT
-voxsay <-renderingmode sing> [Options1] [-save FILENAME] <-index N> [Options2] [ -mf | -sf ] TEXTFILE
+voxsay <-prod voicevox> <-renderingmode sing> [Options1] -list
+voxsay <-prod voicevox> <-renderingmode sing> [Options1] [-save FILENAME] <-index N> [Options2] -t  TALKTEXT
+voxsay <-prod voicevox> <-renderingmode sing> [Options1] [-save FILENAME] <-index N> [Options2] [ -mf | -sf ] TEXTFILE
 ```
 options
 ```
